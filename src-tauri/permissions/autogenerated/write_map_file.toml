@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-write-map-file"
+description = "Enables the write_map_file command without any pre-configured scope."
+commands.allow = ["write_map_file"]
+
+[[permission]]
+identifier = "deny-write-map-file"
+description = "Denies the write_map_file command without any pre-configured scope."
+commands.deny = ["write_map_file"]

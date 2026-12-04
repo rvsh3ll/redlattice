@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-save-internal-map"
+description = "Enables the save_internal_map command without any pre-configured scope."
+commands.allow = ["save_internal_map"]
+
+[[permission]]
+identifier = "deny-save-internal-map"
+description = "Denies the save_internal_map command without any pre-configured scope."
+commands.deny = ["save_internal_map"]

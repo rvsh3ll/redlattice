@@ -1,0 +1,23 @@
+{
+  "$schema": "../gen/schemas/desktop-schema.json",
+  "identifier": "default",
+  "description": "Capability for the main window",
+  "windows": ["main"],
+  "permissions": [
+    "core:default",
+    "opener:default",
+    "dialog:default",
+    "allow-load-autosave",
+    "allow-save-autosave",
+    "allow-load-session",
+    "allow-save-session",
+    "allow-list-saved-maps",
+    "allow-load-saved-map",
+    "allow-save-internal-map",
+    "allow-rename-saved-map",
+    "allow-delete-saved-map",
+    "allow-read-map-file",
+    "allow-write-map-file",
+    "allow-write-export-file"
+  ]
+}

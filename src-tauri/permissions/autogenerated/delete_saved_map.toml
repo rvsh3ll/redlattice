@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-delete-saved-map"
+description = "Enables the delete_saved_map command without any pre-configured scope."
+commands.allow = ["delete_saved_map"]
+
+[[permission]]
+identifier = "deny-delete-saved-map"
+description = "Denies the delete_saved_map command without any pre-configured scope."
+commands.deny = ["delete_saved_map"]
